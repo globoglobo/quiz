@@ -1,0 +1,1990 @@
+[
+  {
+    "question": "1. Which mountain range forms the natural border between Europe and Asia in Russia?",
+    "answer": "A) The Ural Mountains"
+  },
+  {
+    "question": "2.Which African country is completely surrounded by South Africa?",
+    "answer": "A) Lesotho"
+  },
+  {
+    "question": "3. Which country has the most time zones?",
+    "answer": "A) France (12 time zones including overseas territories)"
+  },
+  {
+    "question": "4.What is the southernmost capital in the world?",
+    "answer": "A) Wellington, New Zealand"
+  },
+  {
+    "question": "5. Which African country was known as Upper Volta before deciding to change its name in 1984? HARD QUESTION",
+    "answer": "A) Burkina Faso"
+  },
+  {
+    "question": "6. Which is the only country to border three oceans?",
+    "answer": "A) Canada"
+  },
+  {
+    "question": "7. What is the smallest country in Africa?",
+    "answer": "A) Seychelles"
+  },
+  {
+    "question": "8. The island of Bouvet belongs to which country? HARD QUESTION",
+    "answer": "A) Norway"
+  },
+  {
+    "question": "9. Which country has the most UNESCO World Heritage Sites?",
+    "answer": "A) Italy"
+  },
+  {
+    "question": "10. Which European country has no rivers?",
+    "answer": "A) Malta"
+  },
+  {
+    "question": "11. Which African country has three capital cities?",
+    "answer": "A) South Africa (Pretoria, Cape Town, and Bloemfontein)"
+  },
+  {
+    "question": "12. What is the only island nation in the Persian Gulf?",
+    "answer": "A) Bahrain"
+  },
+  {
+    "question": "13. Which European country produces more than 50% of the world’s cork?",
+    "answer": "A) Portugal"
+  },
+  {
+    "question": "14. Which river flows through Baghdad?",
+    "answer": "A) Tigris River"
+  },
+  {
+    "question": "15. The Danakil Depression, one of the hottest places on Earth, is located in what country?",
+    "answer": "A) Ethiopia"
+  },
+  {
+    "question": "16. What is the capital of Bhutan?",
+    "answer": "A) Thimphu"
+  },
+  {
+    "question": "17. Which deserts covers most of Botswana?",
+    "answer": "A) Kalahari"
+  },
+  {
+    "question": "18. Which currency is used in Cameroon, as well as many other African countries?",
+    "answer": "A) CFA Franc (used mostly in French speaking countries)"
+  },
+  {
+    "question": "19. What is the only country that has a land border with both Denmark and Poland?",
+    "answer": "A) Germany"
+  },
+  {
+    "question": "20. Which South American country has Sucre as their constitutional capital?",
+    "answer": "A) Bolivia"
+  },
+  {
+    "question": "21. In which country is Salar de Uyuni, the world’s largest salt desert?",
+    "answer": "A) Bolivia"
+  },
+  {
+    "question": "22. What do you call the imaginary line that runs through Greenwich, England, marking 0° longitude?",
+    "answer": "A) Greenwich Meridian (also known as Prime Meridian)"
+  },
+  {
+    "question": "23. Which desert is the largest hot desert in the world?",
+    "answer": "A) Sahara Desert"
+  },
+  {
+    "question": "24. The islands of Aruba and Curacao are in Europe, America or Africa?",
+    "answer": "A) America (close to Venezuela)"
+  },
+  {
+    "question": "25. What is the capital of the US State of California?",
+    "answer": "A) Sacramento"
+  },
+  {
+    "question": "26. What is the capital of Portugal?",
+    "answer": "A) Lisbon"
+  },
+  {
+    "question": "27. What is the name of the seasonal winds that bring rain to South and Southeast Asia?",
+    "answer": "A) Monsoon"
+  },
+  {
+    "question": "28. Which sea is located between Italy and the Balkans?",
+    "answer": "A) Adriatic Sea"
+  },
+  {
+    "question": "29. What is the term for a piece of land that is almost completely surrounded by water but connected to the mainland?",
+    "answer": "A) Peninsula"
+  },
+  {
+    "question": "30. Which African country was formerly known as Abyssinia?",
+    "answer": "A) Ethiopia"
+  },
+  {
+    "question": "31. Which country has the longest coastline in the world?",
+    "answer": "A) Canada"
+  },
+  {
+    "question": "32. The Palk Strait separates Indian and what other Asian country?",
+    "answer": "A) Sri Lanka"
+  },
+  {
+    "question": "33. The island of Tasmania belongs to what country?",
+    "answer": "A) Australia"
+  },
+  {
+    "question": "34. What do you call the permanently frozen ground found in polar regions?",
+    "answer": "A) Permafrost"
+  },
+  {
+    "question": "35. Which mountain peak straddles the border between Nepal and Tibet?",
+    "answer": "A) Mount Everest"
+  },
+  {
+    "question": "36.Which European River flows through Vienna, Budapest, and Belgrade?",
+    "answer": "A) Danube"
+  },
+  {
+    "question": "37.What is the capital of Pakistan?",
+    "answer": "A) Islamabad"
+  },
+  {
+    "question": "38. Which African country uses the rand as its currency?",
+    "answer": "A) South Africa"
+  },
+  {
+    "question": "39. Which Canadian province is the largest by area? HARD QUESTION",
+    "answer": "A) Quebec"
+  },
+  {
+    "question": "40. Which US state consists entirely of islands in the Pacific Ocean?",
+    "answer": "A) Hawaii"
+  },
+  {
+    "question": "41. In which Continent is Mongolia located? EASY QUESTION",
+    "answer": "A) Asia"
+  },
+  {
+    "question": "42. Which European country has regions called Flanders and Wallonia?",
+    "answer": "A) Belgium"
+  },
+  {
+    "question": "43. What is the name of the mountain range that runs through Morocco, Algeria, and Tunisia? HARD QUESTION",
+    "answer": "A) Atlas"
+  },
+  {
+    "question": "44. Which Caribbean island nation is the closest to the United States?",
+    "answer": "A) Bahamas"
+  },
+  {
+    "question": "45. Which European city is built on 14 islands connected by bridges?",
+    "answer": "A) Stockholm"
+  },
+  {
+    "question": "46. Which Asian country is made up of over 17,000 islands?",
+    "answer": "A) Indonesia"
+  },
+  {
+    "question": "47. What is the name of the large grassland region that covers parts of Argentina and Uruguay?",
+    "answer": "A) Pampas"
+  },
+  {
+    "question": "48. Which Central Asian country was formerly known as Persia? EASY QUESTION",
+    "answer": "A) Iran"
+  },
+  {
+    "question": "49. What is the name of the fault line that runs along the western coast of California?",
+    "answer": "A) San Andreas Fault"
+  },
+  {
+    "question": "50. In which Ocean are the Tristan da Cunha islands, considered one of the most isolated inhabited islands in the world, with no airport and access only via ship?",
+    "answer": "A) Atlantic"
+  },
+  {
+    "question": "51. The city of Turin is located in which European country?",
+    "answer": "A) Italy"
+  },
+  {
+    "question": "52. Which Caribbean country shares the island of Hispaniola with Haiti?",
+    "answer": "A) Dominican Republic"
+  },
+  {
+    "question": "53. Which of these countries is located furthest south: Egypt, Mexico, or Botswana?",
+    "answer": "A) Botswana"
+  },
+  {
+    "question": "54. The Amstel River flows through which Western European capital?",
+    "answer": "A) Amsterdam"
+  },
+  {
+    "question": "55. Which Central American country has no standing army by constitutional law?",
+    "answer": "A) Costa Rica"
+  },
+  {
+    "question": "56. What type of climate zone is found between the tropical and polar regions?",
+    "answer": "A) Temperate"
+  },
+  {
+    "question": "57. Which South American country has no coastline and is named after its liberator?",
+    "answer": "A) Bolivia"
+  },
+  {
+    "question": "58. Which Nordic country occupies the western part of the Scandinavian Peninsula?",
+    "answer": "A) Norway"
+  },
+  {
+    "question": "59. What do you call the indigenous people of New Zealand?",
+    "answer": "A) Māori"
+  },
+  {
+    "question": "60. Which Australian city is built around a large natural harbor and is famous for its opera house? EASY QUESTION",
+    "answer": "A) Sydney"
+  },
+  {
+    "question": "61. What is the capital of New Zealand?",
+    "answer": "A) Wellington"
+  },
+  {
+    "question": "62. Which Asian River is considered sacred in Hinduism and flows through northern India?",
+    "answer": "A) Ganges River"
+  },
+  {
+    "question": "63. Which African country has both Mediterranean and Atlantic coastlines?",
+    "answer": "A) Morocco"
+  },
+  {
+    "question": "64. Which country's flag features a maple leaf?",
+    "answer": "A) Canada"
+  },
+  {
+    "question": "65. What do you call the study of flags?",
+    "answer": "A) Vexillology"
+  },
+  {
+    "question": "66. What is the only country whose flag is not rectangular or square?",
+    "answer": "A) Nepal"
+  },
+  {
+    "question": "67. Which South American country has a flag with a sun symbol in the center?",
+    "answer": "A) Argentina"
+  },
+  {
+    "question": "68. Which country's flag has the most colors?",
+    "answer": "A) Belize"
+  },
+  {
+    "question": "69. Which country’s flag features a firearm (an AK-47)? HARDEST QUESTION",
+    "answer": "A) Mozambique"
+  },
+  {
+    "question": "70. Which European currency is used by 19 countries? EASY QUESTION",
+    "answer": "A) Euro"
+  },
+  {
+    "question": "71. What is the currency of Japan? EASY QUESTION",
+    "answer": "A) Yen"
+  },
+  {
+    "question": "72. Which of the following countries has a majority Muslim population: Pakistan, India, or Nepal?",
+    "answer": "A) Pakistan"
+  },
+  {
+    "question": "73. What do you call the study of coins and currency?",
+    "answer": "A) Numismatics"
+  },
+  {
+    "question": "74. Which country uses the Swiss franc even though it is not in Switzerland?",
+    "answer": "A) Liechtenstein"
+  },
+  {
+    "question": "75. Which Chinese province is the most populous?",
+    "answer": "A) Guangdong"
+  },
+  {
+    "question": "76. Which state in Sudan declared independence and became a separate country in 2011?",
+    "answer": "A) South Sudan"
+  },
+  {
+    "question": "77. What national flag has a sun with 40 rays, representing tribal unity?",
+    "answer": "A) Kyrgyzstan"
+  },
+  {
+    "question": "78. Which country’s flag features a lion holding a sword?",
+    "answer": "A) Sri Lanka"
+  },
+  {
+    "question": "79. Which city is known as the “City of Light”?",
+    "answer": "A) Paris"
+  },
+  {
+    "question": "80. What is the highest capital city in the world by elevation?",
+    "answer": "A) La Paz"
+  },
+  {
+    "question": "81. Which Asian city was formerly known as Bombay?",
+    "answer": "A) Mumbai"
+  },
+  {
+    "question": "82. What is the oldest continuously inhabited city in the world?",
+    "answer": "A) Damascus"
+  },
+  {
+    "question": "83. What city is known as the “Big Apple”? EASY QUESTION",
+    "answer": "A) New York"
+  },
+  {
+    "question": "84. What is the most populated African city?",
+    "answer": "A) Lagos, Nigeria"
+  },
+  {
+    "question": "85. Which Middle Eastern city is considered holy to three major religions?",
+    "answer": "A) Jerusalem"
+  },
+  {
+    "question": "86. Which city is known as the \"Windy City\"?",
+    "answer": "A) Chicago"
+  },
+  {
+    "question": "87. What is the most populous city in the Southern Hemisphere?",
+    "answer": "A) São Paulo, Brazil"
+  },
+  {
+    "question": "88. Which American city has the same name as legendary immortal bird? This city is in the Southwest of the country.",
+    "answer": "A) Phoenix"
+  },
+  {
+    "question": "89. Which Asian country is known as the \"Land of the Rising Sun\"?",
+    "answer": "A) Japan"
+  },
+  {
+    "question": "90. Which African country is almost completely surrounded by Senegal?",
+    "answer": "A) The Gambia"
+  },
+  {
+    "question": "91. What do you call the molten rock that flows from a volcano?",
+    "answer": "A) Lava"
+  },
+  {
+    "question": "92. Which Asian country consists of four main islands: Honshu, Hokkaido, Kyushu, and Shikoku?",
+    "answer": "A) Japan"
+  },
+  {
+    "question": "93. Which river forms the border between the United States and Mexico for much of its length?",
+    "answer": "A) Rio Grande"
+  },
+  {
+    "question": "94. Which ocean is the smallest and shallowest of the world's five oceans?",
+    "answer": "A) Arctic Ocean"
+  },
+  {
+    "question": "95. Which African country was never colonized by European powers?",
+    "answer": "A) Ethiopia (also Liberia)"
+  },
+  {
+    "question": "96. Which European country is famous for its fjords and Northern Lights?",
+    "answer": "A) Norway"
+  },
+  {
+    "question": "97. What is the name of the large grassland region that covers parts of Kenya and Tanzania?",
+    "answer": "A) Serengeti"
+  },
+  {
+    "question": "98. Which country has borders with both the Black Sea and the Mediterranean Sea?",
+    "answer": "A) Turkey"
+  },
+  {
+    "question": "99. In what year was the European Union founded, following the signing of the Maastricht Treaty?",
+    "answer": "A) 1993"
+  },
+  {
+    "question": "100. Does India border China?",
+    "answer": "A) Yes"
+  },
+  {
+    "question": "101. How many countries does Norway border?",
+    "answer": "A) 3"
+  },
+  {
+    "question": "102. Which European country is made up of over 200,000 islands?",
+    "answer": "A) Sweden"
+  },
+  {
+    "question": "103. Which two countries are separated by the Strait of Gibraltar?",
+    "answer": "A) Spain and Morocco"
+  },
+  {
+    "question": "104. Which European countries are separated by the Pyrenees mountains?",
+    "answer": "A) Spain and France"
+  },
+  {
+    "question": "105. Does France border Switzerland?",
+    "answer": "A) Yes"
+  },
+  {
+    "question": "106. Does China border Afghanistan?",
+    "answer": "A) Yes"
+  },
+  {
+    "question": "107. Does Germany border Czech Republic?",
+    "answer": "A) Yes"
+  },
+  {
+    "question": "108. Which has more people: Nigeria or Brazil?",
+    "answer": "A) Nigeria"
+  },
+  {
+    "question": "109. Which has more people: Germany or Turkey?",
+    "answer": "A) Turkey"
+  },
+  {
+    "question": "110. Which has more people: Canada or Australia?",
+    "answer": "A) Canada"
+  },
+  {
+    "question": "111. Which African country's flag features an eagle in the center?",
+    "answer": "A) Egypt"
+  },
+  {
+    "question": "112. Which Asian country has Mandarin as its official language? EASY QUESTION",
+    "answer": "A) China"
+  },
+  {
+    "question": "113. What is the most widely spoken language in Brazil?",
+    "answer": "A) Portuguese"
+  },
+  {
+    "question": "114. Which language family does English belong to?",
+    "answer": "A) Germanic"
+  },
+  {
+    "question": "115. Which South American country has Dutch as an official language?",
+    "answer": "A) Suriname"
+  },
+  {
+    "question": "116. Which European country has four official languages?",
+    "answer": "A) Switzerland"
+  },
+  {
+    "question": "117. What do you call a language that is no longer spoken by any native speakers?",
+    "answer": "A) Dead language"
+  },
+  {
+    "question": "118. Which Asian language uses three different writing systems: hiragana, katakana, and kanji?",
+    "answer": "A) Japanese"
+  },
+  {
+    "question": "119. Which European country has Catalan as one of its official languages?",
+    "answer": "A) Andorra (also Spain regionally)"
+  },
+  {
+    "question": "120. What is the name of the large desert that covers parts of China and Mongolia?",
+    "answer": "A) Gobi Desert"
+  },
+  {
+    "question": "121. Which African country has Cairo as its capital?",
+    "answer": "A) Egypt"
+  },
+  {
+    "question": "122. What do you call the area of calm weather at the center of a hurricane?",
+    "answer": "A) Eye"
+  },
+  {
+    "question": "123. Which African country is home to the ancient city of Timbuktu?",
+    "answer": "A) Mali"
+  },
+  {
+    "question": "124. Which ancient wonder of the world still stands in Egypt? EASY QUESTION",
+    "answer": "A) Pyramids of Giza"
+  },
+  {
+    "question": "125. What is the name of the massive stone heads found on a remote Pacific Island?",
+    "answer": "A) Moai statues"
+  },
+  {
+    "question": "126. Which natural rock formation in Australia is sacred to Aboriginal peoples? HARD QUESTION",
+    "answer": "A) Uluru"
+  },
+  {
+    "question": "127. What do you call the ancient Incan city located high in the Andes Mountains of Peru?",
+    "answer": "A) Machu Picchu"
+  },
+  {
+    "question": "128. What is the name of the massive Christ statue overlooking Rio de Janeiro?",
+    "answer": "A) Christ the Redeemer"
+  },
+  {
+    "question": "129. In which city is the Taj Mahal located?",
+    "answer": "A) Agra, India"
+  },
+  {
+    "question": "130. What do you call the famous waterfall on the border between the United States and Canada?",
+    "answer": "A) Niagara Falls"
+  },
+  {
+    "question": "131. Which ancient city was buried by volcanic ash from Mount Vesuvius?",
+    "answer": "A) Pompeii"
+  },
+  {
+    "question": "132. Which massive dam spans the Nile River in Egypt? HARDEST QUESTION",
+    "answer": "A) Aswan High Dam"
+  },
+  {
+    "question": "133. In which US State is Mount Rushmore located?",
+    "answer": "A) South Dakota"
+  },
+  {
+    "question": "134. Which bridge connects San Francisco to Marin County and is famous for its orange color? EASY QUESTION",
+    "answer": "A) Golden Gate Bridge (it may appear reddish, but the official color name is International Orange)"
+  },
+  {
+    "question": "135. Which ancient defensive wall stretches across northern China? EASY QUESTION",
+    "answer": "A) Great Wall of China"
+  },
+  {
+    "question": "136. Which ancient library was once the center of learning in the ancient world and was located in Egypt?",
+    "answer": "A) Library of Alexandria"
+  },
+  {
+    "question": "137. Which famous waterfall in Venezuela is the world's tallest uninterrupted waterfall?",
+    "answer": "A) Angel Falls"
+  },
+  {
+    "question": "138. Which skyscraper in Dubai is currently the world's tallest building?",
+    "answer": "A) Burj Khalifa"
+  },
+  {
+    "question": "139. Which suspension bridge opened in 1937 and connects Brooklyn to Manhattan?",
+    "answer": "A) Brooklyn Bridge"
+  },
+  {
+    "question": "140. What do you call the millennium wheel observation wheel that stands on the Thames in London?",
+    "answer": "A) London Eye"
+  },
+  {
+    "question": "141. Which twin towers in Malaysia were once the world's tallest buildings?",
+    "answer": "A) Petronas Towers"
+  },
+  {
+    "question": "142. What is the name of the massive dam completed in 2006 that spans the Yangtze River in China?",
+    "answer": "A) Three Gorges Dam"
+  },
+  {
+    "question": "143. Which modern art museum in Spain, designed by Frank Gehry, opened in 1997?",
+    "answer": "A) Guggenheim Museum, Bilbao"
+  },
+  {
+    "question": "144. Which tunnel connecting England and France opened in 1994?",
+    "answer": "A) Channel Tunnel"
+  },
+  {
+    "question": "145. On land, what is the longest mountain range on Earth?",
+    "answer": "A) Andes"
+  },
+  {
+    "question": "146. What is the largest island in the Mediterranean Sea?",
+    "answer": "A) Sicily"
+  },
+  {
+    "question": "147. Which river forms the Grand Canyon?",
+    "answer": "A) Colorado River"
+  },
+  {
+    "question": "148. Which landlocked country has the highest average elevation in the world?",
+    "answer": "A) Bhutan"
+  },
+  {
+    "question": "149. Approximately what percentage of Earth's surface is covered by water?",
+    "answer": "A) About 71%"
+  },
+  {
+    "question": "150. What percentage of the world's fresh water is stored in Antarctica's ice sheet?",
+    "answer": "A) Approximately 70%"
+  },
+  {
+    "question": "151. What is the approximate altitude of La Rinconada, Peru, making it the world's highest permanent settlement?",
+    "answer": "A) About 5100 meters (16700 feet)"
+  },
+  {
+    "question": "152. Which capital city has the highest population density in the world?",
+    "answer": "A) Manila"
+  },
+  {
+    "question": "153. What percentage of Russia's total land area is located in Asia versus Europe?",
+    "answer": "A) It is 77% in Asia and 23% in Europe"
+  },
+  {
+    "question": "154. What is the smallest country in the world by area?",
+    "answer": "A) Vatican"
+  },
+  {
+    "question": "155. Which river flows through both Egypt and Sudan?",
+    "answer": "A) Nile"
+  },
+  {
+    "question": "156. What is the capital of Kazakhstan?",
+    "answer": "A) Astana"
+  },
+  {
+    "question": "158. What island nation lies east of Madagascar?",
+    "answer": "A) Mauritius"
+  },
+  {
+    "question": "159. What is the capital of Slovenia?",
+    "answer": "A) Ljubljana"
+  },
+  {
+    "question": "160. Which European country shares borders with both Germany and Russia?",
+    "answer": "A) Poland"
+  },
+  {
+    "question": "161. What body of water separates Saudi Arabia from Africa?",
+    "answer": "A) Red Sea"
+  },
+  {
+    "question": "162. What is the capital of Iceland?",
+    "answer": "A) Reykjavík"
+  },
+  {
+    "question": "163. The African country of Swaziland changed its official name in 2018. What is the new name of the country?",
+    "answer": "A) Eswatini"
+  },
+  {
+    "question": "164. In which continent is Belize located?",
+    "answer": "A) North America"
+  },
+  {
+    "question": "165. Which river is the longest in South America?",
+    "answer": "A) Amazon River"
+  },
+  {
+    "question": "166. What is the capital of Nepal?",
+    "answer": "A) Kathmandu"
+  },
+  {
+    "question": "167. Which US state is closest to Russia? EASY QUESTION",
+    "answer": "A) Alaska"
+  },
+  {
+    "question": "168. Which country is home to the ancient city of Petra?",
+    "answer": "A) Jordan"
+  },
+  {
+    "question": "169. What mountain range runs along the northern edge of India?",
+    "answer": "A) Himalayas"
+  },
+  {
+    "question": "170. Which river flows through Paris?",
+    "answer": "A) Seine"
+  },
+  {
+    "question": "171. What is the capital of Uruguay?",
+    "answer": "A) Montevideo"
+  },
+  {
+    "question": "172. What country is the city of Kraków in?",
+    "answer": "A) Poland"
+  },
+  {
+    "question": "173. Which mountain is the highest in Africa?",
+    "answer": "A) Mount Kilimanjaro"
+  },
+  {
+    "question": "174. What is the capital of Canada?",
+    "answer": "A) Ottawa"
+  },
+  {
+    "question": "175. Which landlocked country lies between France and Spain?",
+    "answer": "A) Andorra"
+  },
+  {
+    "question": "176. Which Asian country has a yellow star in its flag and is one of the largest exporters of cashew nuts in the world?",
+    "answer": "A) Vietnam"
+  },
+  {
+    "question": "177. Which landlocked African country is known for its large uranium reserves and shares its name with a river? HARD QUESTION",
+    "answer": "A) Niger"
+  },
+  {
+    "question": "178. Which European country has a double-headed eagle on its flag and is known for bunkers built during the communist era?",
+    "answer": "A) Albania"
+  },
+  {
+    "question": "179. Which Middle Eastern country has cedar trees on its flag and a coastline along the Mediterranean Sea?",
+    "answer": "A) Lebanon"
+  },
+  {
+    "question": "180. Which island nation in the Indian Ocean is famous for its biodiversity and unique species like the aye-aye and baobab trees?",
+    "answer": "A) Madagascar"
+  },
+  {
+    "question": "181. What is the only country in the world whose name starts with an O?",
+    "answer": "A) Oman"
+  },
+  {
+    "question": "182. Which European microstate is located entirely within Italy and is one of the world’s oldest republics?",
+    "answer": "A) San Marino"
+  },
+  {
+    "question": "183. What is the capital of North Korea?",
+    "answer": "A) Pyongyang"
+  },
+  {
+    "question": "184. What is the capital of Brazil?",
+    "answer": "A) Brasília"
+  },
+  {
+    "question": "185. Which Polynesian kingdom, consisting of around 170 islands, became independent from the United Kingdom in 1970? HARD QUESTION",
+    "answer": "A) Tonga"
+  },
+  {
+    "question": "186. What is the only sea without any coastline?",
+    "answer": "A) Sargasso Sea"
+  },
+  {
+    "question": "187. Which is the only country to lie entirely above 1,000 meters elevation?",
+    "answer": "A) Lesotho"
+  },
+  {
+    "question": "188. Which African capital city is located furthest west on the mainland?",
+    "answer": "A) Dakar (Senegal)"
+  },
+  {
+    "question": "189. Which African country has Portuguese as its official language and the most populous capital among Lusophone African nations?",
+    "answer": "A) Angola"
+  },
+  {
+    "question": "190. Which is the largest state in Brazil by area? HARDEST QUESTION",
+    "answer": "A) Amazonas"
+  },
+  {
+    "question": "192. In which Canadian province is the city of Calgary located?",
+    "answer": "A) Alberta"
+  },
+  {
+    "question": "193. Which region of Spain includes the cities of Bilbao and San Sebastián?",
+    "answer": "A) Basque Country"
+  },
+  {
+    "question": "194. Which Indian state is known for the Thar Desert?",
+    "answer": "A) Rajasthan"
+  },
+  {
+    "question": "195. In which U.S. state is the Grand Canyon located?",
+    "answer": "A) Arizona"
+  },
+  {
+    "question": "196. Which state in Australia is home to the Great Ocean Road?",
+    "answer": "A) Victoria"
+  },
+  {
+    "question": "197. Which German city-state is also a major port on the North Sea?",
+    "answer": "A) Hamburg"
+  },
+  {
+    "question": "198. Which U.S. state is the only one composed entirely of islands?",
+    "answer": "A) Hawaii"
+  },
+  {
+    "question": "199. Which province in South Africa contains Johannesburg and Pretoria? HARDEST QUESTION",
+    "answer": "A) Gauteng"
+  },
+  {
+    "question": "200. Which Canadian province is officially bilingual?",
+    "answer": "A) New Brunswick"
+  },
+  {
+    "question": "201. Which Indian state is home to the city of Bengaluru (Bangalore)? HARD QUESTION",
+    "answer": "A) Karnataka"
+  },
+  {
+    "question": "202. Which state in Mexico contains the city of Cancún?",
+    "answer": "A) Quintana Roo"
+  },
+  {
+    "question": "203. Which Asian country's currency is called the won?",
+    "answer": "A) South Korea (North Korea as well)"
+  },
+  {
+    "question": "204. Which Middle Eastern country uses the shekel as its currency?",
+    "answer": "A) Israel"
+  },
+  {
+    "question": "205. Which region in Belgium is officially Dutch speaking?",
+    "answer": "A) Flanders"
+  },
+  {
+    "question": "206. Which country has the southernmost permanently inhabited place on Earth?",
+    "answer": "A) Chile (Puerto Williams)"
+  },
+  {
+    "question": "207. Which capital city lies on the banks of the Tiber River?",
+    "answer": "A) Rome"
+  },
+  {
+    "question": "208. Which island is shared by Haiti and the Dominican Republic?",
+    "answer": "A) Hispaniola"
+  },
+  {
+    "question": "209. What is the least densely populated country in Africa? HARD QUESTION",
+    "answer": "A) Namibia"
+  },
+  {
+    "question": "210. Which U.S. state is the only one with a tropical rainforest?",
+    "answer": "A) Hawaii"
+  },
+  {
+    "question": "211. Which U.S. state is nicknamed the “Sunshine State”?",
+    "answer": "A) Florida"
+  },
+  {
+    "question": "212. Which U.S. state is home to the city of Nashville, famous for country music?",
+    "answer": "A) Tennessee"
+  },
+  {
+    "question": "213. Which U.S. state is the largest producer of potatoes?",
+    "answer": "A) Idaho"
+  },
+  {
+    "question": "214. Which U.S. state is the only one to have a non-rectangular flag?",
+    "answer": "A) Ohio"
+  },
+  {
+    "question": "215. Which U.S. state is the smallest by area?",
+    "answer": "A) Rhode Island"
+  },
+  {
+    "question": "216. Which U.S. state was the last to join the Union?",
+    "answer": "A) Hawaii"
+  },
+  {
+    "question": "217. Which state has the highest waterfall in the United States, Yosemite Falls?",
+    "answer": "A) California"
+  },
+  {
+    "question": "218. Which state is known as the “Golden State”?",
+    "answer": "A) California"
+  },
+  {
+    "question": "219. What state is famous for its jazz music and Mardi Gras celebrations?",
+    "answer": "A) Louisiana"
+  },
+  {
+    "question": "220. Which state has the city of Seattle?",
+    "answer": "A) Washington"
+  },
+  {
+    "question": "221. Which state is famous for the Statue of Liberty? EASY QUESTION",
+    "answer": "A) New York"
+  },
+  {
+    "question": "222. Which state is nicknamed the “Lone Star State”?",
+    "answer": "A) Texas"
+  },
+  {
+    "question": "223. Which state is home to the city of Chicago?",
+    "answer": "A) Illinois"
+  },
+  {
+    "question": "224. What is the official language of Egypt?",
+    "answer": "A) Arabic"
+  },
+  {
+    "question": "225. Which European country primarily speaks Spanish? EASY QUESTION",
+    "answer": "A) Spain"
+  },
+  {
+    "question": "226. What language is commonly spoken in Argentina?",
+    "answer": "A) Spanish"
+  },
+  {
+    "question": "227. Which country’s official languages include Afrikaans, English, isiZulu, and isiXhosa?",
+    "answer": "A) South Africa"
+  },
+  {
+    "question": "228. Which country has Quechua as one of its official languages alongside Spanish?",
+    "answer": "A) Peru"
+  },
+  {
+    "question": "229. Which language family does Hungarian belong to?",
+    "answer": "A) Uralic"
+  },
+  {
+    "question": "230. What is the official language of the Canadian province of Quebec? EASY QUESTION",
+    "answer": "A) French"
+  },
+  {
+    "question": "231. What language was created by L. L. Zamenhof meant to be a universal second language?",
+    "answer": "A) Esperanto"
+  },
+  {
+    "question": "232. Which Western European country’s national anthem has no lyrics?",
+    "answer": "A) Spain"
+  },
+  {
+    "question": "233. The Bismarck Sea is located in the Pacific Ocean, north of Papua New Guinea. Its name is derived from the political leader of which European country?",
+    "answer": "A) Germany"
+  },
+  {
+    "question": "234. “Jana Gana Mana” is the national anthem of which country?",
+    "answer": "A) India"
+  },
+  {
+    "question": "235. Which European country’s anthem, “La Marseillaise,” is known for its revolutionary tone?",
+    "answer": "A) France"
+  },
+  {
+    "question": "236. “Kimigayo” is the national anthem of which country and is one of the shortest in the world?",
+    "answer": "A) Japan"
+  },
+  {
+    "question": "237. Which country's national anthem is called \"The Star-Spangled Banner\"? EASY QUESTION",
+    "answer": "A) United States"
+  },
+  {
+    "question": "238. Which is the only Central American country without a Caribbean coastline?",
+    "answer": "A) El Salvador"
+  },
+  {
+    "question": "239. Which Central American country uses the Balboa and the U.S. Dollar as currency?",
+    "answer": "A) Panama"
+  },
+  {
+    "question": "240. Which Central American country is famous for the Mayan ruins of Copán?",
+    "answer": "A) Honduras"
+  },
+  {
+    "question": "241. Which Central American country has English as its official language?",
+    "answer": "A) Belize"
+  },
+  {
+    "question": "242. Which continent has the most countries?",
+    "answer": "A) Africa"
+  },
+  {
+    "question": "243. What is the tallest mountain in North America?",
+    "answer": "A) Denali (Mount McKinley)"
+  },
+  {
+    "question": "244. Which country is the largest by land area? EASY QUESTION",
+    "answer": "A) Russia"
+  },
+  {
+    "question": "245. Which country has the city of Marrakech?",
+    "answer": "A) Morocco"
+  },
+  {
+    "question": "246. Which of these deserts is not in Africa: Namib, Kalahari, Sonoran?",
+    "answer": "A) Sonoran (USA)"
+  },
+  {
+    "question": "247. Which country is bigger: Canada or the United States?",
+    "answer": "A) Canada"
+  },
+  {
+    "question": "248. Which country is bigger: China or India?",
+    "answer": "A) China"
+  },
+  {
+    "question": "249. Which country is bigger: Russia or Canada?",
+    "answer": "A) Russia"
+  },
+  {
+    "question": "250. Which country is bigger: Mexico or Saudi Arabia?",
+    "answer": "A) Saudi Arabia"
+  },
+  {
+    "question": "251. Which country is bigger: France or Spain?",
+    "answer": "A) France"
+  },
+  {
+    "question": "252. Which country is bigger: South Africa or Egypt?",
+    "answer": "A) South Africa"
+  },
+  {
+    "question": "253. Which country is bigger: Ukraine or Poland?",
+    "answer": "A) Ukraine"
+  },
+  {
+    "question": "254. Which country is bigger: Norway or Sweden?",
+    "answer": "A) Sweden"
+  },
+  {
+    "question": "255. Which country is bigger: Italy or the United Kingdom?",
+    "answer": "A) Italy"
+  },
+  {
+    "question": "256. Which country is bigger: Japan or Germany?",
+    "answer": "A) Japan"
+  },
+  {
+    "question": "257. Which country is bigger: New Zealand or Iceland?",
+    "answer": "A) New Zealand"
+  },
+  {
+    "question": "258. Which country is bigger: Colombia or Venezuela?",
+    "answer": "A) Colombia"
+  },
+  {
+    "question": "259. Which country is bigger: Turkey or Greece?",
+    "answer": "A) Turkey"
+  },
+  {
+    "question": "260. Which country has more people: Indonesia or Pakistan?",
+    "answer": "A) Indonesia"
+  },
+  {
+    "question": "261. Which country has more people: Nigeria or Mexico?",
+    "answer": "A) Nigeria"
+  },
+  {
+    "question": "262. Which country has more people: Russia or Japan?",
+    "answer": "A) Russia"
+  },
+  {
+    "question": "263. Which country has more people: Bangladesh or Russia?",
+    "answer": "A) Bangladesh"
+  },
+  {
+    "question": "264. Which country has more people: Egypt or Iran?",
+    "answer": "A) Egypt"
+  },
+  {
+    "question": "265. Which of these countries has less than 5 million people: Qatar or Lebanon?",
+    "answer": "A) Qatar"
+  },
+  {
+    "question": "266. Which of these countries has more inhabitants: New Zealand or Portugal?",
+    "answer": "A) Portugal"
+  },
+  {
+    "question": "267. Which of these countries has less than 5 million people: Uruguay or Philippines?",
+    "answer": "A) Uruguay"
+  },
+  {
+    "question": "268. Which country produces the most coffee in the world?",
+    "answer": "A) Brazil"
+  },
+  {
+    "question": "269. Which country has the highest GDP (nominal)?",
+    "answer": "A) United States"
+  },
+  {
+    "question": "270. Which country has the most coffee plantations in Africa?",
+    "answer": "A) Ethiopia"
+  },
+  {
+    "question": "271. Which country has the largest population of wild tigers?",
+    "answer": "A) India"
+  },
+  {
+    "question": "272. Which country is the largest producer of diamonds?",
+    "answer": "A) Russia"
+  },
+  {
+    "question": "273. Which country has the highest number of airports?",
+    "answer": "A) United States"
+  },
+  {
+    "question": "274. Which country has the largest Muslim population?",
+    "answer": "A) Indonesia"
+  },
+  {
+    "question": "275. Which country is the largest producer of cocoa beans?",
+    "answer": "A) Ivory Coast (Côte d’Ivoire)"
+  },
+  {
+    "question": "276. Which country produces the most olive oil?",
+    "answer": "A) Spain"
+  },
+  {
+    "question": "277. Which country is the world’s largest producer of gold?",
+    "answer": "A) China"
+  },
+  {
+    "question": "278. Which country has the highest number of national parks?",
+    "answer": "A) Australia"
+  },
+  {
+    "question": "279. Which country has the most UNESCO World Heritage Sites in Asia?",
+    "answer": "A) China"
+  },
+  {
+    "question": "280. Which country has the largest number of people who speak Arabic as their first language?",
+    "answer": "A) Egypt"
+  },
+  {
+    "question": "281. Which country has the highest number of Nobel Prize winners?",
+    "answer": "A) United States"
+  },
+  {
+    "question": "282. Which country has the largest population of endangered elephants?",
+    "answer": "A) Botswana"
+  },
+  {
+    "question": "283. Which city is the largest in Australia by population?",
+    "answer": "A) Sydney"
+  },
+  {
+    "question": "284. Which city is the largest in India by population?",
+    "answer": "A) Mumbai"
+  },
+  {
+    "question": "285. Which city is famous for the Angkor Wat temple complex nearby?",
+    "answer": "A) Siem Reap"
+  },
+  {
+    "question": "286. Which city is famous for being the location of the first modern Olympic Games? EASY QUESTION",
+    "answer": "A) Athens"
+  },
+  {
+    "question": "287. Which city is known for the Hagia Sophia?",
+    "answer": "A) Istanbul"
+  },
+  {
+    "question": "288. Which city is famous for its historic university founded in 1088, the oldest in continuous operation? HARD QUESTION",
+    "answer": "A) Bologna"
+  },
+  {
+    "question": "289. Which city is home to the historic red-brick Kremlin and Red Square?",
+    "answer": "A) Moscow"
+  },
+  {
+    "question": "290. Which city is known for Oktoberfest, the world’s largest beer festival?",
+    "answer": "A) Munich"
+  },
+  {
+    "question": "291. Which city is famous for its annual international arts festival called the Fringe?",
+    "answer": "A) Edinburgh"
+  },
+  {
+    "question": "292. Which city is known for its medieval walled city and its role in the Camino de Santiago?",
+    "answer": "A) Santiago de Compostela"
+  },
+  {
+    "question": "293. Which city is known for its skyline dominated by the CN Tower?",
+    "answer": "A) Toronto"
+  },
+  {
+    "question": "294. Which city is known for the Alhambra, a Moorish fortress and palace?",
+    "answer": "A) Granada"
+  },
+  {
+    "question": "295. Which city is famous for Times Square and Broadway theaters? EASY QUESTION",
+    "answer": "A) New York City"
+  },
+  {
+    "question": "296. Which city is home to the iconic Charles Bridge, built in the 14th century?",
+    "answer": "A) Prague"
+  },
+  {
+    "question": "297. Which island nation is known for the Galápagos Islands?",
+    "answer": "A) Ecuador"
+  },
+  {
+    "question": "298. Which island country is the most populous in the Caribbean?",
+    "answer": "A) Cuba"
+  },
+  {
+    "question": "299. Which island country is the smallest in Asia by land area?",
+    "answer": "A) Maldives"
+  },
+  {
+    "question": "300. What is the capital of Hawaii?",
+    "answer": "A) Honolulu"
+  },
+  {
+    "question": "301. Which island is famous for the volcano Mount Fuji visible from its shores?",
+    "answer": "A) Honshu (Japan)"
+  },
+  {
+    "question": "302. Which island is known as the “Emerald Isle”?",
+    "answer": "A) Ireland"
+  },
+  {
+    "question": "304. What is the official language of Ethiopia? HARD QUESTION",
+    "answer": "A) Amharic"
+  },
+  {
+    "question": "305. Which language uses the Hangul writing system?",
+    "answer": "A) Korean"
+  },
+  {
+    "question": "306. In which of these countries is Tamil often spoken: Sri Lanka, Russia, or Brazil?",
+    "answer": "A) Sri Lanka"
+  },
+  {
+    "question": "307. The Lut Desert is located in which country? HARD QUESTION",
+    "answer": "A) Iran"
+  },
+  {
+    "question": "308. Mesopotamia means 'the land between the rivers'. Which are those rivers?",
+    "answer": "A) Euphrates and Tigris"
+  },
+  {
+    "question": "309. Which nation is Dubai located in? EASY QUESTION",
+    "answer": "A) United Arab Emirates"
+  },
+  {
+    "question": "310. Which state contains the northernmost point in the continental US?",
+    "answer": "A) Minnesota"
+  },
+  {
+    "question": "311. What is the currency in Albania? HARD QUESTION",
+    "answer": "A) Lek"
+  },
+  {
+    "question": "312. What country is known as \"Land of a Thousand Lakes\"?",
+    "answer": "A) Finland"
+  },
+  {
+    "question": "313. In which mountain range would you find the K2, the second-highest peak in the world?",
+    "answer": "A) Karakoram Range"
+  },
+  {
+    "question": "314. Which country is the largest by area in the Middle East?",
+    "answer": "A) Saudi Arabia"
+  },
+  {
+    "question": "315. What is the capital city of Lebanon?",
+    "answer": "A) Beirut"
+  },
+  {
+    "question": "316. Which Middle Eastern country is the world’s largest oil producer? EASY QUESTION",
+    "answer": "A) Saudi Arabia"
+  },
+  {
+    "question": "317. Which desert spans parts of Syria, Jordan, and Iraq?",
+    "answer": "A) Syrian Desert"
+  },
+  {
+    "question": "318. Which body of water separates Saudi Arabia from Egypt?",
+    "answer": "A) Red Sea"
+  },
+  {
+    "question": "319. Which country is known as the Land of Fire and Ice due to its volcanoes and glaciers?",
+    "answer": "A) Iceland"
+  },
+  {
+    "question": "320. Which famous historical landmark is in Wiltshire, UK and was built many centuries ago?",
+    "answer": "A) Stonehenge"
+  },
+  {
+    "question": "321. What is the largest continent by land area?",
+    "answer": "A) Asia"
+  },
+  {
+    "question": "322. What type of map shows elevation by linking points of the same height with contour lines?",
+    "answer": "A) Topographic map"
+  },
+  {
+    "question": "323. In which ocean is the Bermuda Triangle located?",
+    "answer": "A) Atlantic"
+  },
+  {
+    "question": "324. What is the longest river in Canada?",
+    "answer": "A) Mackenzie River"
+  },
+  {
+    "question": "325. Which two U.S. states do not share a border with any other state?",
+    "answer": "A) Alaska and Hawaii"
+  },
+  {
+    "question": "326. In which African country, located in the Northern Hemisphere, were found the ancient churches of Lalibela, carved entirely below ground level? HARD QUESTION",
+    "answer": "A) Ethiopia"
+  },
+  {
+    "question": "327. Which of these countries has territories in multiple continents: India, Peru, Spain?",
+    "answer": "A) Spain (territories in Africa)"
+  },
+  {
+    "question": "328. How many countries does South Korea border?",
+    "answer": "A) One"
+  },
+  {
+    "question": "329. What is the longest river in Russia, flowing through Siberia into the Arctic Ocean? HARD QUESTION",
+    "answer": "A) Lena River"
+  },
+  {
+    "question": "330. Which Pacific Island, part of French Polynesia, is known for its black sand beaches and Mount Otemanu?",
+    "answer": "A) Bora Bora"
+  },
+  {
+    "question": "331. Which ocean is on the East Coast of the United States? EASY QUESTION",
+    "answer": "A) The Atlantic Ocean"
+  },
+  {
+    "question": "332. Which of these countries has a population of less than one million people: Ghana, Iceland or Bolivia?",
+    "answer": "A) Iceland"
+  },
+  {
+    "question": "333. Which Baltic capital is the northernmost?",
+    "answer": "A) Tallin (Estonia)"
+  },
+  {
+    "question": "334. How many countries does Ukraine border?",
+    "answer": "A) Seven"
+  },
+  {
+    "question": "335. Which ancient city, now in Tunisia, rivaled Rome before its destruction?",
+    "answer": "A) Carthage"
+  },
+  {
+    "question": "336. What is the largest country in South America? EASY QUESTION",
+    "answer": "A) Brazil"
+  },
+  {
+    "question": "337. In which city would you find the Blue Mosque, famous for its six minarets and blue ceramic tiles?",
+    "answer": "A) Istanbul, Turkey"
+  },
+  {
+    "question": "338. Whose faces are carved into Mount Rushmore in the USA?",
+    "answer": "A) George Washington, Thomas Jefferson, Abraham Lincoln, Theodore Roosevelt (Four US Presidents)"
+  },
+  {
+    "question": "339. In which country would you find Neuschwanstein Castle, which inspired Disney's Sleeping Beauty Castle?",
+    "answer": "A) Germany"
+  },
+  {
+    "question": "340. Which country gifted the Statue of Liberty to the USA?",
+    "answer": "A) France"
+  },
+  {
+    "question": "341. Which volcano in Indonesia erupted around 1815, creating one of the most powerful eruptions in recorded history? HARDEST QUESTION",
+    "answer": "A) Mount Tambora"
+  },
+  {
+    "question": "342. Which country’s flag is the only one with a distinctive design on its front and back?",
+    "answer": "A) Paraguay"
+  },
+  {
+    "question": "343. Which European country’s flag features a map of its territory, a unique trait among national flags?",
+    "answer": "A) Cyprus (also Kosovo)"
+  },
+  {
+    "question": "344. What national flag features a trident, symbolizing its maritime heritage? HARD QUESTION",
+    "answer": "A) Barbados"
+  },
+  {
+    "question": "345. What is the currency of Russia?",
+    "answer": "A) Ruble"
+  },
+  {
+    "question": "346. Which Southeast Asian country uses the baht?",
+    "answer": "A) Thailand"
+  },
+  {
+    "question": "347. In which country would you find Cappadocia, famous for its fairy chimneys, underground cities, and hot air balloon rides?",
+    "answer": "A) Turkey"
+  },
+  {
+    "question": "348. What Irish cliffs were used as the dramatic backdrop for the planet Ahch-To in \"Star Wars: The Last Jedi\"?",
+    "answer": "A) Cliffs of Moher"
+  },
+  {
+    "question": "349. Which country’s flag features a condor?",
+    "answer": "A) Ecuador"
+  },
+  {
+    "question": "350. In which Asian country would you find the Terracotta Army, thousands of life-sized clay soldiers?",
+    "answer": "A) China"
+  },
+  {
+    "question": "351. Which continent is the only one with land in all four hemispheres?",
+    "answer": "A) Africa"
+  },
+  {
+    "question": "352. What is the state capital of New York? Is it New York City, Albany, or Rochester?",
+    "answer": "A) Albany"
+  },
+  {
+    "question": "353. What are the two most visited countries in the world by international tourists annually?",
+    "answer": "A) France and Spain"
+  },
+  {
+    "question": "354. What is the most visited country in Africa by international tourists annually?",
+    "answer": "A) Morocco"
+  },
+  {
+    "question": "355. Which sunny islands were first called the Sandwich Islands before changing their name in 1810?",
+    "answer": "A) Hawaii"
+  },
+  {
+    "question": "356. What nation consumes the most beer per capita annually?",
+    "answer": "A) Czechia (the country is famous for its beers, such as Pilsner)"
+  },
+  {
+    "question": "357. What is the most sparsely populated sovereign country in the world?",
+    "answer": "A) Mongolia"
+  },
+  {
+    "question": "358. In which country can we find the Socotra Archipelago, home of the Dragon's Blood Tree?",
+    "answer": "A) Yemen"
+  },
+  {
+    "question": "359. How many countries does Brazil border? HARD QUESTION",
+    "answer": "A) 10"
+  },
+  {
+    "question": "360. What is the deepest point in all the world's oceans?",
+    "answer": "A) Mariana’s Trench"
+  },
+  {
+    "question": "361. Which country is a long, thin nation on the western coast of South America?",
+    "answer": "A) Chile"
+  },
+  {
+    "question": "362. Which strait separates the North Island and South Island of New Zealand?",
+    "answer": "A) Cook Strait"
+  },
+  {
+    "question": "363. What is the largest country in Africa by land area?",
+    "answer": "A) Algeria"
+  },
+  {
+    "question": "364. Which sea is located between the Balkan Peninsula and Anatolia? HARD QUESTION",
+    "answer": "A) Aegean Sea"
+  },
+  {
+    "question": "365. Which river is the longest in Asia?",
+    "answer": "A) Yangtze River"
+  },
+  {
+    "question": "366. Which desert is known for its distinctive red sand dunes and is located primarily in Australia?",
+    "answer": "A) Simpson Desert"
+  },
+  {
+    "question": "367. What is the name of the vast, treeless plain of the Arctic and sub-Arctic regions?",
+    "answer": "A) Tundra"
+  },
+  {
+    "question": "368. What is the capital city of Ethiopia?",
+    "answer": "A) Addis Ababa"
+  },
+  {
+    "question": "369. What is the name of the peninsula that includes Spain and Portugal?",
+    "answer": "A) Iberian Peninsula"
+  },
+  {
+    "question": "370. What is the name of the Portuguese archipelago in the Atlantic known for its volcanic landscapes?",
+    "answer": "A) Azores"
+  },
+  {
+    "question": "371. Which city is called the \"Gateway to India\"?",
+    "answer": "A) Mumbai"
+  },
+  {
+    "question": "372. What is the largest peninsula in the world?",
+    "answer": "A) Arabian Peninsula"
+  },
+  {
+    "question": "373. Which ocean surrounds the Maldives?",
+    "answer": "A) Indian Ocean"
+  },
+  {
+    "question": "374. What country has the fourth-highest population in the world?",
+    "answer": "A) Indonesia"
+  },
+  {
+    "question": "375. What is the world’s largest cave?",
+    "answer": "A) Son Doong Cave in Vietnam"
+  },
+  {
+    "question": "376. What is the shortest river in the world? HARD QUESTION",
+    "answer": "A) Roe River, Montana, USA"
+  },
+  {
+    "question": "377. What is the largest active volcano in the world?",
+    "answer": "A) Mauna Loa in Hawaii"
+  },
+  {
+    "question": "378. How many countries sit on the equator?",
+    "answer": "A) 13"
+  },
+  {
+    "question": "379. What is the largest museum in the world?",
+    "answer": "A) Louvre, in Paris"
+  },
+  {
+    "question": "380. Which country is the most biodiverse in the world?",
+    "answer": "A) Brazil"
+  },
+  {
+    "question": "381. What is the name of the cold, dry wind that blows from the Alps across the Rhône Valley in France?",
+    "answer": "A) Mistral"
+  },
+  {
+    "question": "382. What is the term for a line on a map connecting points of equal atmospheric pressure?",
+    "answer": "A) Isobar"
+  },
+  {
+    "question": "383. Which country is the only one in Southeast Asia that was never colonized by a European power?",
+    "answer": "A) Thailand"
+  },
+  {
+    "question": "384. Which famous Greek Island is known for its white buildings with blue roofs?",
+    "answer": "A) Santorini"
+  },
+  {
+    "question": "385. Which remote island in the South Atlantic Ocean served as the exile location for Napoleon Bonaparte?",
+    "answer": "A) Saint Helena"
+  },
+  {
+    "question": "386. Which US State has the highest population?",
+    "answer": "A) California"
+  },
+  {
+    "question": "387. Which animal appears on the flag of the State of California?",
+    "answer": "A) Bear"
+  },
+  {
+    "question": "388. What is the second biggest lake among the Great Lakes of North America?",
+    "answer": "A) Lake Huron"
+  },
+  {
+    "question": "389. What is Just Room Enough Island known for?",
+    "answer": "A) Being the smallest inhabited island in the world"
+  },
+  {
+    "question": "390. What is the lowest point in the U.S.?",
+    "answer": "A) Death Valley, USA"
+  },
+  {
+    "question": "391. What is the name of the Strait that separates Alaska from Russia?",
+    "answer": "A) Bering Strait"
+  },
+  {
+    "question": "392. Which city surpassed Las Vegas to become the world’s largest gambling market?",
+    "answer": "A) Macao"
+  },
+  {
+    "question": "393. What is the capital city of Austria?",
+    "answer": "A) Vienna"
+  },
+  {
+    "question": "394. What is the capital city of the state of Texas?",
+    "answer": "A) Austin"
+  },
+  {
+    "question": "395. How many countries are there on the continent of Africa?",
+    "answer": "A) 54"
+  },
+  {
+    "question": "396. What is the official currency of Mexico?",
+    "answer": "A) Peso"
+  },
+  {
+    "question": "397. What is the official language of Liechtenstein?",
+    "answer": "A) German"
+  },
+  {
+    "question": "398. In which country are the Dolomites located? HARD QUESTION",
+    "answer": "A) Italy"
+  },
+  {
+    "question": "399. Which country is known as the Land of a Million Elephants?",
+    "answer": "A) Laos"
+  },
+  {
+    "question": "400. What is the capital city of Ghana?",
+    "answer": "A) Accra"
+  },
+  {
+    "question": "401. What is the official language of Moldova?",
+    "answer": "A) Romanian"
+  },
+  {
+    "question": "402. How many time zones are there in China?",
+    "answer": "A) One"
+  },
+  {
+    "question": "403. What city would you visit to see the Trevi Fountain?",
+    "answer": "A) Rome, Italy"
+  },
+  {
+    "question": "404. Approximately what percentage of the world’s population lives in the Northern Hemisphere? Is it 30%, 50% or 90%?",
+    "answer": "A) 90%"
+  },
+  {
+    "question": "405. Which body of water separates Australia and New Zealand?",
+    "answer": "A) Tasman Sea"
+  },
+  {
+    "question": "406. What is the official currency of India?",
+    "answer": "A) Rupee"
+  },
+  {
+    "question": "407. What is the official currency of Denmark?",
+    "answer": "A) Danish Krone"
+  },
+  {
+    "question": "408. What is the monetary unit of South Africa?",
+    "answer": "A) Rand"
+  },
+  {
+    "question": "409. Which country's currency is the Ringgit?",
+    "answer": "A) Malaysia"
+  },
+  {
+    "question": "410. The hryvnia is the currency of what European country?",
+    "answer": "A) Ukraine"
+  },
+  {
+    "question": "411. Which currency is used in Indonesia?",
+    "answer": "A) Indonesian Rupiah"
+  },
+  {
+    "question": "412. Which currency is used in Pakistan?",
+    "answer": "A) Pakistani Rupee"
+  },
+  {
+    "question": "413. What is the monetary unit of Kenya?",
+    "answer": "A) Shilling"
+  },
+  {
+    "question": "414. Which non-existent currency was proposed by John Maynard Keynes during World War II as a global reserve currency? HARDEST QUESTION",
+    "answer": "A) Bancor"
+  },
+  {
+    "question": "415. Which country was the first to adopt Bitcoin as legal tender?",
+    "answer": "A) El Salvador"
+  },
+  {
+    "question": "416. What is the official currency of the People's Republic of China, commonly referred to as the Yuan?",
+    "answer": "A) Renminbi"
+  },
+  {
+    "question": "417. In which year was South Sudan recognized as an independent country by the UN? Was it 1999, 2011 or 2020?",
+    "answer": "A) 2011"
+  },
+  {
+    "question": "418. What did Ceylon change its name to in 1972?",
+    "answer": "A) Sri Lanka"
+  },
+  {
+    "question": "419. What is the highest mountain in Britain?",
+    "answer": "A) Ben Nevis"
+  },
+  {
+    "question": "420. What are the five boroughs of New York?",
+    "answer": "A) The Bronx, Brooklyn, Manhattan, Queens, and Staten Island"
+  },
+  {
+    "question": "421. Located in the state of Kentucky, what is the name of the US Army post famous for housing the United States Bullion Depository?",
+    "answer": "A) Fort Knox"
+  },
+  {
+    "question": "422. Which animal appears on the flag of Sri Lanka?",
+    "answer": "A) Lion"
+  },
+  {
+    "question": "423. Which African country uses .za at the end of their internet addresses?",
+    "answer": "A) South Africa"
+  },
+  {
+    "question": "424. Which European country uses .ch at the end of their internet addresses?",
+    "answer": "A) Switzerland"
+  },
+  {
+    "question": "425. Which Asian country uses .kr at the end of their internet addresses?",
+    "answer": "A) South Korea"
+  },
+  {
+    "question": "426. Which three countries does Mexico share a land border with?",
+    "answer": "A) USA, Belize, Guatemala"
+  },
+  {
+    "question": "427. In which US state would you find Harvard University?",
+    "answer": "A) Massachusetts"
+  },
+  {
+    "question": "428. Which river flows through Glasgow?",
+    "answer": "A) Clyde"
+  },
+  {
+    "question": "429. Which language is spoken in Bangladesh?",
+    "answer": "A) Bengali"
+  },
+  {
+    "question": "430. Which tiny island nation, once a British protectorate, has a highly sought-after internet domain .tv that generates significant revenue for its small economy?",
+    "answer": "A) Tuvalu"
+  },
+  {
+    "question": "431. What season does Australia experience in December? EASY QUESTION",
+    "answer": "A) Summer"
+  },
+  {
+    "question": "432. Which continent is Cambodia located in?",
+    "answer": "A) Asia"
+  },
+  {
+    "question": "433. New Zealand was named by Abel Tasman after a location in which European Country?",
+    "answer": "A) Netherlands (province of Zeeland)"
+  },
+  {
+    "question": "434. Known for the Gateway of India monument and Bollywood film industry, which city is the financial capital of India?",
+    "answer": "A) Mumbai"
+  },
+  {
+    "question": "435. How many US states begin with the letter 'M'?",
+    "answer": "A) Eight (Missouri, Michigan, Massachusetts, Montana, Minnesota, Maine, Maryland, Mississippi)"
+  },
+  {
+    "question": "436. The White Sea is located in which country?",
+    "answer": "A) Russia"
+  },
+  {
+    "question": "437. Which British overseas territory has a flag that portrays a shipwreck? HARD QUESTION",
+    "answer": "A) Bermuda"
+  },
+  {
+    "question": "438. In which country would you find the capital city of Santiago?",
+    "answer": "A) Chile"
+  },
+  {
+    "question": "439. What is the capital of China? EASY QUESTION",
+    "answer": "A) Beijing"
+  },
+  {
+    "question": "440. Which of the seven new Wonders of the World is located in Europe?",
+    "answer": "A) The Colosseum, Italy"
+  },
+  {
+    "question": "441. On which river does the Taj Mahal stand on the banks of? HARD QUESTION",
+    "answer": "A) Yamuna River"
+  },
+  {
+    "question": "442. Which country holds the famous Saint Basil's Cathedral?",
+    "answer": "A) Russia"
+  },
+  {
+    "question": "443. What is the flattest country on Earth?",
+    "answer": "A) Maldives"
+  },
+  {
+    "question": "444. Which of these countries does the Congo River flow through: Angola, the Democratic Republic of Congo or Morocco?",
+    "answer": "A) The Democratic Republic of Congo"
+  },
+  {
+    "question": "445. Mount Vinson is the highest peak in Antarctica. True or False?",
+    "answer": "A) True"
+  },
+  {
+    "question": "446. What famous American city was once called New Amsterdam?",
+    "answer": "A) New York City"
+  },
+  {
+    "question": "447. Which famous city was formerly known as Leningrad?",
+    "answer": "A) Saint Petersburg"
+  },
+  {
+    "question": "448. Which Latin American country was formerly known as New Spain?",
+    "answer": "A) Mexico"
+  },
+  {
+    "question": "449. What Asian city was formerly known as Edo?",
+    "answer": "A) Tokyo"
+  },
+  {
+    "question": "450. In what US State can we find the Liberty Bell, an iconic American Symbol?",
+    "answer": "A) Pennsylvania"
+  },
+  {
+    "question": "451. Which flightless bird is endemic to New Zealand and has become the country's national symbol?",
+    "answer": "A) Kiwi"
+  },
+  {
+    "question": "452. What large mammal is found only in the bamboo forests of central China and has become a symbol of wildlife conservation?",
+    "answer": "A) Giant Panda"
+  },
+  {
+    "question": "453. In which country would you find lemurs in their natural habitat, as they are found nowhere else in the world?",
+    "answer": "A) Madagascar"
+  },
+  {
+    "question": "454. What large African mammal is found only in the Democratic Republic of Congo and is closely related to the giraffe?",
+    "answer": "A) Okapi"
+  },
+  {
+    "question": "455. What is the term for a piece of land that is completely surrounded by water but is too small to be called an island?",
+    "answer": "A) Islet"
+  },
+  {
+    "question": "456. Which imaginary line divides the Earth into the Northern and Southern hemispheres? EASY QUESTION",
+    "answer": "A) Equator"
+  },
+  {
+    "question": "457. The island of Sakhalin currently belongs to what country? HARD QUESTION",
+    "answer": "A) Russia"
+  },
+  {
+    "question": "458. What two countries have a population of more than 1 billion? EASY QUESTION",
+    "answer": "A) India and China"
+  },
+  {
+    "question": "459. What is the name of the Russian exclave between Poland and Lithuania?",
+    "answer": "A) Kaliningrad"
+  },
+  {
+    "question": "460. Which desert surrounds Las Vegas, Nevada?",
+    "answer": "A) Mojave Desert"
+  },
+  {
+    "question": "461. Which U.S. state is home to Yellowstone National Park?",
+    "answer": "A) Wyoming"
+  },
+  {
+    "question": "462. What country is sometimes nicknamed \"The Land of Smiles\"?",
+    "answer": "A) Thailand"
+  },
+  {
+    "question": "463. What is the capital of Moldova?",
+    "answer": "A) Chisinau"
+  },
+  {
+    "question": "464. What is the capital of Senegal (a city through which an important automobile competition passes)?",
+    "answer": "A) Dakar"
+  },
+  {
+    "question": "465. The Christmas Island belongs to which country?",
+    "answer": "A) Australia"
+  },
+  {
+    "question": "466. What is the capital of Zimbabwe? HARD QUESTION",
+    "answer": "A) Harare"
+  },
+  {
+    "question": "467. What is the capital of Uganda? HARD QUESTION",
+    "answer": "A) Kampala"
+  },
+  {
+    "question": "468. What is the capital of Jamaica?",
+    "answer": "A) Kingston"
+  },
+  {
+    "question": "469. Nassau is the capital city of which country?",
+    "answer": "A) Bahamas"
+  },
+  {
+    "question": "470. What Middle Eastern city was once known as the “Paris of the Middle East”?",
+    "answer": "A) Beirut, Lebanon"
+  },
+  {
+    "question": "471. What European country is known for flamenco dancing, paella, and running with bulls? EASY QUESTION",
+    "answer": "A) Spain"
+  },
+  {
+    "question": "472. Which Asian country is famous for its kimchi, K-pop, and taekwondo? EASY QUESTION",
+    "answer": "A) South Korea"
+  },
+  {
+    "question": "473. In which country are the holy cities of Mecca and Medina located?",
+    "answer": "A) Saudi Arabia"
+  },
+  {
+    "question": "474. What is the only country named after a woman? HARD QUESTION",
+    "answer": "A) Saint Lucia"
+  },
+  {
+    "question": "475. What country has the largest Muslim population in the world?",
+    "answer": "A) Indonesia"
+  },
+  {
+    "question": "476. Which country’s calendar is 13 months long?",
+    "answer": "A) Ethiopia"
+  },
+  {
+    "question": "477. With which country does France share its longest border?",
+    "answer": "A) Brazil (sharing a border through France’s overseas territory French Guiana)"
+  },
+  {
+    "question": "478. Which two countries have a map of their country on their flags? HARD QUESTION",
+    "answer": "A) Cyprus and Kosovo"
+  },
+  {
+    "question": "479. Which island changes administration between France and Spain every six months? HARD QUESTION",
+    "answer": "A) Pheasant Island"
+  },
+  {
+    "question": "480. Name the 2 countries located within Italy’s borders.",
+    "answer": "A) San Marino and Vatican City"
+  },
+  {
+    "question": "481. The hammer and the sickle were two symbols used by the 20th century flag of which country? EASY QUESTION",
+    "answer": "A) USSR"
+  },
+  {
+    "question": "482. How many stars are on the Chinese flag?",
+    "answer": "A) 5"
+  },
+  {
+    "question": "483. On what continent would you find the city of Baku?",
+    "answer": "A) Asia"
+  },
+  {
+    "question": "484. Bern is the capital of which European country?",
+    "answer": "A) Switzerland"
+  },
+  {
+    "question": "485. What desert spans Ethiopia, Eritrea, and Djibouti?",
+    "answer": "A) Danakil"
+  },
+  {
+    "question": "486. Are there deserts in India?",
+    "answer": "A) Yes"
+  },
+  {
+    "question": "487. Which country has the highest population: Vietnam, Tanzania, or France?",
+    "answer": "A) Vietnam"
+  },
+  {
+    "question": "488. Which country has the highest population: Portugal, Serbia, or Panama?",
+    "answer": "A) Portugal"
+  },
+  {
+    "question": "489. Which country has more than 100 million people: Thailand, Ethiopia, or Kenya?",
+    "answer": "A) Ethiopia"
+  },
+  {
+    "question": "490. Which country has more population: Spain or Ghana?",
+    "answer": "A) Spain"
+  },
+  {
+    "question": "491. Which of these countries has a population of less than 1 million people: Maldives, Albania, Jamaica, or New Zealand?",
+    "answer": "A) Maldives"
+  },
+  {
+    "question": "492. Which country has more population: Brazil or Bangladesh?",
+    "answer": "A) Brazil"
+  },
+  {
+    "question": "493. What is the capital of Greenland?",
+    "answer": "A) Nuuk"
+  },
+  {
+    "question": "494. The Faroe Islands are a self-governing archipelago within the kingdom of which country?",
+    "answer": "A) Denmark"
+  },
+  {
+    "question": "495. Which UK island is located in the Irish Sea and has its own parliament, the Tynwald?",
+    "answer": "A) Isle of Man"
+  },
+  {
+    "question": "496. What island country lies east of Madagascar and is known for its beaches and volcanic peaks?",
+    "answer": "A) Mauritius"
+  },
+  {
+    "question": "497. What island is home to Mount Etna, one of the most active volcanoes in the world?",
+    "answer": "A) Sicily"
+  },
+  {
+    "question": "498. Which region in northern Italy is known for cities like Milan and Bergamo? HARD QUESTION",
+    "answer": "A) Lombardy"
+  },
+  {
+    "question": "499. Which autonomous region of China is home to Lhasa and the Himalayas?",
+    "answer": "A) Tibet"
+  },
+  {
+    "question": "500. The city of Seattle is located in which US State?",
+    "answer": "A) Washington"
+  }
+]
